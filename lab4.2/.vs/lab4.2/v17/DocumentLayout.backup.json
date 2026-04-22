@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\oop\\lab4.2pr\\lab4.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\lab4.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:lab4.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Triangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Trapezoid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Figure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Circle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Circle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Figure.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDB36A02-F676-41EA-B1E8-0057C23C2ECE}|..\\UnitTest1\\UnitTest1.vcxproj|D:\\university\\oop\\lab4.2pr\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Trapezoid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Triangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35B4D749-6801-42C7-817D-393D5AEF7695}|lab4.2.vcxproj|solutionrelative:Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T22:35:18.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Circle.h",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.h",
+              "RelativeDocumentMoniker": "Circle.h",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.h",
+              "RelativeToolTip": "Circle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T21:53:25.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rectangle.h",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.h",
+              "RelativeDocumentMoniker": "Rectangle.h",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.h",
+              "RelativeToolTip": "Rectangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T21:53:11.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Figure.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.cpp",
+              "RelativeDocumentMoniker": "Figure.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.cpp",
+              "RelativeToolTip": "Figure.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:52:49.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Circle.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.cpp",
+              "RelativeDocumentMoniker": "Circle.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Circle.cpp",
+              "RelativeToolTip": "Circle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:52:02.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Triangle.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.cpp",
+              "RelativeDocumentMoniker": "Triangle.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.cpp",
+              "RelativeToolTip": "Triangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:51:56.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Figure.h",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.h",
+              "RelativeDocumentMoniker": "Figure.h",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Figure.h",
+              "RelativeToolTip": "Figure.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T21:52:27.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Trapezoid.h",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.h",
+              "RelativeDocumentMoniker": "Trapezoid.h",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.h",
+              "RelativeToolTip": "Trapezoid.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T21:53:49.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Triangle.h",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.h",
+              "RelativeDocumentMoniker": "Triangle.h",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Triangle.h",
+              "RelativeToolTip": "Triangle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-21T21:53:37.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab4.2.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\lab4.2.cpp",
+              "RelativeDocumentMoniker": "lab4.2.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\lab4.2.cpp",
+              "RelativeToolTip": "lab4.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:49:30.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Trapezoid.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.cpp",
+              "RelativeDocumentMoniker": "Trapezoid.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Trapezoid.cpp",
+              "RelativeToolTip": "Trapezoid.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:52:00.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Rectangle.cpp",
+              "DocumentMoniker": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.cpp",
+              "RelativeDocumentMoniker": "Rectangle.cpp",
+              "ToolTip": "D:\\university\\oop\\lab4.2pr\\lab4.2\\Rectangle.cpp",
+              "RelativeToolTip": "Rectangle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-21T21:52:01.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
